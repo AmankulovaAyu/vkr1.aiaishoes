@@ -1,0 +1,53 @@
+/* src/components/Categories/Categories.css */
+
+.categories-section {
+  padding: 80px 0; /* Воздух сверху и снизу блока */
+}
+
+.section-title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: var(--color-text-main);
+  font-weight: 600;
+}
+
+.categories-grid {
+  display: grid;
+  /* Автоматически подстраиваем колонки: минимум 220px, максимум 1 доля (fr) */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.category-card {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  text-decoration: none;
+}
+
+/* Эффект взаимодействия */
+.category-card:hover {
+  transform: translateY(-8px); /* Приподнимаем карточку */
+  box-shadow: var(--shadow-md); /* Усиливаем тень (используем твою вишневую тень) */
+  border-color: var(--color-primary); /* Подсвечиваем контур */
+}
+
+.category-content h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  color: var(--color-primary); /* Акцентный вишневый цвет */
+}
+
+.category-content p {
+  font-size: 14px;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}

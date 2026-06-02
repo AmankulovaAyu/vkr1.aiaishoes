@@ -1,0 +1,21 @@
+/* src/components/ProductsGrid/ProductsGrid.css */
+
+.products-grid-section {
+  padding: 60px 0;
+}
+
+/* Заголовок "Новая коллекция" - он уже автоматически будет элегантным шрифтом Playfair */
+.products-grid-section .section-title {
+  text-align: center;
+  font-size: 38px;
+  margin-bottom: 50px;
+  color: var(--color-primary);
+}
+
+.products-grid {
+  display: grid;
+  /* Делаем сетку гибкой: от 250px ширины карточки до 1 равной доли */
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+  justify-items: center; /* Центрируем карточки, если экран очень широкий */
+}

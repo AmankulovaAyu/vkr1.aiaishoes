@@ -1,0 +1,224 @@
+/* src/pages/CartPage/CartPage.css */
+
+.cart-page {
+  padding: 40px 20px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cart-title {
+  text-align: center;
+  font-size: 32px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+/* Сетка: левая часть (товары) занимает больше места, правая (оформление) - меньше */
+.cart-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+/* --- ЛЕВАЯ ЧАСТЬ: СПИСОК ТОВАРОВ --- */
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  gap: 20px;
+  align-items: center;
+}
+
+.cart-item-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-item-info {
+  flex-grow: 1;
+}
+
+.cart-item-info h3 {
+  font-size: 18px;
+  margin: 0 0 8px 0;
+  color: #333;
+}
+
+.cart-item-info p {
+  color: #666;
+  font-size: 14px;
+  margin: 0 0 10px 0;
+}
+
+/* Блок с ценой и удалением */
+.cart-item-price {
+  text-align: right;
+  min-width: 120px;
+}
+
+.cart-item-price p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #781630;
+  margin: 0 0 10px 0;
+}
+
+.cart-remove-btn {
+  color: #ff4757;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+}
+
+.cart-remove-btn:hover {
+  text-decoration: underline;
+}
+
+
+/* --- ПРАВАЯ ЧАСТЬ: ФОРМА И ОПЛАТА --- */
+.cart-summary {
+  background-color: #fcfcfc;
+  padding: 30px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  /* Делаем блок "липким", чтобы он ездил за экраном при скролле товаров */
+  position: sticky;
+  top: 90px;
+}
+
+.cart-summary h2 {
+  font-size: 24px;
+  margin-top: 0;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #781630;
+  color: #333;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+}
+
+.form-group input, 
+.form-group textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-group input:focus, 
+.form-group textarea:focus {
+  border-color: #781630;
+}
+
+
+/* --- КНОПКИ --- */
+.cart-btn-primary {
+  background-color: #781630;
+  color: white;
+  padding: 15px;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.cart-btn-primary:hover:not(:disabled) {
+  background-color: #9e1f42;
+}
+
+.cart-btn-primary:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+
+/* --- ПУСТАЯ КОРЗИНА --- */
+.cart-empty {
+  text-align: center;
+  padding: 100px 20px;
+  min-height: 40vh;
+}
+
+.cart-empty h2 {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.cart-empty p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+
+/* --- АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ --- */
+@media (max-width: 900px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+  
+  .cart-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 500px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-item-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
+
+  .cart-item-price {
+    text-align: left;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .cart-item-price p {
+    margin: 0;
+  }
+}

@@ -1,0 +1,57 @@
+/* src/styles/global.css */
+@import './variables.css';
+
+/* Подключаем 2 шрифта: Playfair Display (для красоты) и Montserrat (для чтения) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+
+/* 1. Жесткий сброс всех стандартных отступов браузера */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2. Базовые настройки тела сайта */
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--color-bg-base);
+  color: var(--color-text-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 👗 ЭЛЕГАНТНЫЙ АКЦЕНТ: Все заголовки теперь с красивыми засечками */
+h1, h2, h3, h4, .logo {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* 3. Очистка ссылок */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+/* 4. Очистка маркеров у списков */
+ul, ol {
+  list-style: none;
+}
+
+/* 5. Сброс дефолтных рамок у кнопок */
+button {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  background: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* 6. Ограничитель ширины контента */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}

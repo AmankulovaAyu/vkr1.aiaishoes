@@ -1,0 +1,150 @@
+/* styles/responsive.css */
+
+/* ========== ПЛАНШЕТЫ (768px - 1024px) ========== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .container {
+    padding: 0 var(--tablet-padding);
+  }
+  
+  .section-header h3 {
+    font-size: 1.7rem;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  
+  .hero-text h2 {
+    font-size: 2.5rem;
+  }
+  
+  .nav-links {
+    gap: 24px;
+  }
+}
+
+/* ========== МОБИЛЬНЫЕ (до 768px) ========== */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--mobile-padding);
+  }
+  
+  /* Заголовки */
+  .section-header {
+    flex-direction: column;
+    gap: 12px;
+    margin: var(--spacing-xl) 0 var(--spacing-md);
+  }
+  
+  .section-header h3 {
+    font-size: 1.5rem;
+  }
+  
+  /* Сетки */
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+  
+  .categories-grid,
+  .experts-grid,
+  .blog-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  /* Кнопки */
+  .btn-primary, .btn-secondary {
+    padding: 10px 24px;
+    font-size: 0.9rem;
+  }
+  
+  /* Текст */
+  body {
+    font-size: 14px;
+  }
+  
+  /* Отступы */
+  .hero {
+    padding: 40px 0 32px;
+  }
+  
+  .footer {
+    margin-top: 40px;
+    padding: 40px 0 20px;
+  }
+}
+
+/* ========== МАЛЕНЬКИЕ ТЕЛЕФОНЫ (до 480px) ========== */
+@media (max-width: 480px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .product-card .product-title {
+    font-size: 0.85rem;
+  }
+  
+  .product-card .current-price {
+    font-size: 0.9rem;
+  }
+  
+  .hero-text h2 {
+    font-size: 1.6rem;
+  }
+  
+  .hero-badge {
+    font-size: 0.6rem;
+  }
+  
+  .sale-block {
+    padding: 24px 16px;
+  }
+  
+  .sale-block h3 {
+    font-size: 1.3rem;
+  }
+  
+  .analyzer-card {
+    padding: 28px 20px;
+  }
+  
+  .modal-content {
+    padding: 20px;
+  }
+}
+
+/* ========== ДЕСКТОПЫ БОЛЬШИЕ (1400px+) ========== */
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1400px;
+  }
+  
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+  }
+}
+
+/* ========== УЛУЧШЕНИЯ ДЛЯ TOUCH-УСТРОЙСТВ ========== */
+@media (hover: none) and (pointer: coarse) {
+  button, 
+  .category-card, 
+  .product-card,
+  .add-to-cart {
+    cursor: default;
+  }
+  
+  button:active,
+  .category-card:active,
+  .product-card:active {
+    opacity: 0.7;
+  }
+}
+
+/* ========== DARK MODERNA (опционально) ========== */
+@media (prefers-color-scheme: dark) {
+  /* Темная тема (если понадобится) */
+}

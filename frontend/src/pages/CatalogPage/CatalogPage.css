@@ -1,0 +1,81 @@
+/* src/pages/CatalogPage/CatalogPage.css */
+
+/* Плавное появление страницы каталога */
+.catalog-page {
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(15px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* Элегантные эффекты наведения для меню категорий */
+.catalog-page aside ul li {
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.catalog-page aside ul li:hover {
+  color: #781630 !important;
+  transform: translateX(8px); /* Мягкий сдвиг текста вправо при наведении */
+}
+
+/* Кастомный скроллбар для эстетики (работает в Chrome/Safari) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+}
+::-webkit-scrollbar-thumb {
+  background: #781630; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #5a1024; 
+}
+
+/* --- АДАПТИВНОСТЬ ДЛЯ ТЕЛЕФОНОВ И ПЛАНШЕТОВ --- */
+@media (max-width: 900px) {
+  /* Ломаем горизонтальный флекс: сайдбар прыгает наверх, товары вниз */
+  .catalog-page > div:last-child {
+    flex-direction: column !important;
+    gap: 20px !important;
+  }
+
+  .catalog-page aside {
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+  
+  /* Делаем списки фильтров горизонтальными на телефоне */
+  .catalog-page aside ul {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 500px) {
+  .catalog-page h1 {
+    font-size: 28px !important;
+  }
+}
+.catalog-title { color: #781630; font-family: 'Playfair Display', serif; margin-bottom: 30px; }
+.catalog-content { display: flex; gap: 40px; }
+.catalog-sidebar { width: 250px; display: flex; flex-direction: column; gap: 20px; }
+.filter-group { display: flex; flex-direction: column; gap: 10px; }
+.filter-group button { 
+  background: none; border: none; text-align: left; cursor: pointer; 
+  padding: 8px; border-radius: 4px; transition: 0.2s; 
+}
+.filter-group button.active { background: #781630; color: #fff; }
+.catalog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; flex-grow: 1; }
+.no-products { text-align: center; padding: 50px; border: 1px dashed #ccc; }

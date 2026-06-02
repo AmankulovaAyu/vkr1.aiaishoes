@@ -1,0 +1,70 @@
+/* pages/HomePage/HomePage.css */
+.homepage {
+  animation: pageEnter 0.5s ease;
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.homepage-loader {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.homepage-loader p {
+  color: var(--stone);
+  font-size: 1rem;
+}
+/* src/pages/HomePage/HomePage.css */
+/* src/pages/HomePage/HomePage.css */
+/* src/pages/HomePage/HomePage.css */
+
+.section-title {
+  display: block;
+  width: 100%; /* Растягиваем на всю доступную ширину */
+  margin: 0 0 40px 0; /* Убираем авто-отступы по бокам, оставляем только отступ снизу */
+  
+  /* Делаем легкий градиент для объема, чтобы длинный блок не казался скучным */
+  background: linear-gradient(135deg, #781630 0%, #921a38 100%); 
+  color: #ffffff; 
+  
+  font-size: 28px;
+  font-family: 'Playfair Display', 'Georgia', serif;
+  font-weight: 500;
+  letter-spacing: 2px;
+  text-transform: uppercase; /* Делаем все буквы заглавными для шика */
+  
+  padding: 20px 0; /* Расширяем плашку по высоте */
+  text-align: center; /* Текст строго по центру */
+  
+  border-radius: 12px; /* Мягко скругляем углы */
+  box-shadow: 0 8px 20px rgba(120, 22, 48, 0.15); /* Элегантная тень */
+}
+
+/* Легкий эффект при наведении для живости */
+.section-title:hover {
+  transform: translateY(-3px);
+}
+
+/* Аккуратная бордовая линия под заголовком */
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 2px;
+  background-color: #781630;
+  margin: 20px auto 0;
+  opacity: 0.8;
+}

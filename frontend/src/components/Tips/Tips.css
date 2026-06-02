@@ -1,0 +1,98 @@
+/* src/components/Tips/Tips.css */
+.tips-section {
+  padding: 40px 0 60px;
+}
+
+.tips-section .section-title {
+  text-align: center;
+  font-size: 38px;
+  color: var(--color-primary);
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--color-text-muted);
+  margin-bottom: 32px;
+  font-size: 16px;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  margin: 32px 0;
+}
+
+.tip-card {
+  background: var(--color-bg-card); /* Белый фон */
+  border-radius: 20px;
+  padding: 28px 24px;
+  border: 1px solid var(--border-color); /* Нежная граница */
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.tip-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary); /* При наведении граница становится вишневой */
+}
+
+/* Вишневый круглый фон для иконок */
+.tip-icon {
+  width: 60px;
+  height: 60px;
+  background: var(--color-primary); 
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+.tip-card:hover .tip-icon {
+  background: var(--color-primary-hover); /* Светлеет при наведении карточки */
+  transform: scale(1.05);
+}
+
+.tip-icon i {
+  font-size: 1.8rem;
+  color: var(--color-text-light); /* Белая иконка внутри */
+  font-style: normal; /* Убираем наклон эмодзи */
+}
+
+.tip-title {
+  font-family: 'Playfair Display', serif; /* Наш элегантный шрифт */
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+
+.tip-text {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .tips-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .tip-card {
+    padding: 20px;
+  }
+  
+  .tip-icon {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .tip-icon i {
+    font-size: 1.5rem;
+  }
+}

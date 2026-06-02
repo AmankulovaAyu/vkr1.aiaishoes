@@ -1,0 +1,100 @@
+/* src/components/SizeCalculator/SizeCalculator.css */
+
+.size-calculator-section {
+  background-color: #FDFBF7; /* Чуть светлее основного фона для контраста */
+  padding: 60px 0;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  margin-top: 40px;
+}
+
+.calc-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.calc-info {
+  flex: 1;
+}
+
+.calc-info h2 {
+  font-size: 32px;
+  color: var(--color-primary);
+  margin-bottom: 15px;
+}
+
+.calc-info p {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+.calc-form-wrapper {
+  flex: 1;
+  background-color: var(--color-bg-card);
+  padding: 30px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+}
+
+.calc-form {
+  display: flex;
+  gap: 10px;
+}
+
+.calc-input {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  font-family: inherit;
+  outline: none;
+}
+
+.calc-input:focus {
+  border-color: var(--color-primary);
+}
+
+.calc-btn {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 24px;
+  border-radius: var(--radius-sm);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.calc-btn:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.calc-result {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: var(--color-bg-base);
+  border-radius: var(--radius-sm);
+  text-align: center;
+  font-size: 18px;
+  color: var(--color-text-main);
+}
+
+.calc-result strong {
+  color: var(--color-primary);
+  font-size: 24px;
+  margin-left: 10px;
+}
+
+/* Адаптивность для телефонов */
+@media (max-width: 768px) {
+  .calc-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .calc-form {
+    flex-direction: column;
+  }
+}
